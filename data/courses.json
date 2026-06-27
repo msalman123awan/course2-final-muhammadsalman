@@ -1,0 +1,14 @@
+[
+    {
+        "id": "technical-foundations",
+        "title": "Technical Foundations"
+    },
+    {
+        "id": "frontend",
+        "title": "Frontend Development"
+    },
+    {
+        "id": "backend",
+        "title": "Backend Development"
+    }
+]
